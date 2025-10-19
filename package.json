@@ -1,0 +1,30 @@
+{
+  "name": "sesi-folklore-chatbot",
+  "version": "1.0.0",
+  "description": "청도중앙초등학교 세시풍속 대화형 질문답변 시스템",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve . -l 3000",
+    "build": "echo 'No build process needed for static site'",
+    "deploy": "echo 'Deploy to your preferred hosting service'"
+  },
+  "keywords": [
+    "세시풍속",
+    "전통명절",
+    "교육",
+    "챗봇",
+    "질문답변",
+    "한국전통문화"
+  ],
+  "author": "청도중앙초등학교",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/sesi-folklore-chatbot.git"
+  },
+  "homepage": "https://your-username.github.io/sesi-folklore-chatbot"
+}
